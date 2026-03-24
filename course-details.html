@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Details - Eduvora</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">Eduvora</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-item">Home</a></li>
+        <li><a href="about.html" class="nav-item">About</a></li>
+        <li><a href="courses.html" class="nav-item active">Courses</a></li>
+        <li><a href="contact.html" class="nav-item">Contact</a></li>
+      </ul>
+      <div class="nav-auth">
+        <div id="authButtons">
+          <a href="login.html" class="nav-item">Login</a>
+          <a href="register.html" class="btn">Register</a>
+        </div>
+        <div id="userProfile">
+          <span id="userNameDisplay"></span>
+          <button id="logoutBtn" class="btn btn-outline" style="padding: 6px 16px;">Logout</button>
+        </div>
+      </div>
+      <button class="hamburger" id="hamburger">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Course Details Hero -->
+  <section class="course-hero">
+    <div class="container">
+      <div style="max-width: 800px;">
+        <span class="course-category" style="position: static; margin-bottom: 1rem; display: inline-block;">Development</span>
+        <h1 class="hero-title" style="font-size: 2.5rem; margin-bottom: 1rem; text-align: left;">Complete Python Bootcamp: Go from zero to hero in Python 3</h1>
+        <p class="hero-subtitle" style="text-align: left; font-size: 1.1rem; margin-bottom: 1.5rem;">Learn Python like a Professional Start from the basics and go all the way to creating your own applications and games.</p>
+        <div class="course-rating" style="margin-bottom: 1rem;">
+          <i class="fas fa-star" style="color:#fbbf24;"></i>
+          <i class="fas fa-star" style="color:#fbbf24;"></i>
+          <i class="fas fa-star" style="color:#fbbf24;"></i>
+          <i class="fas fa-star" style="color:#fbbf24;"></i>
+          <i class="fas fa-star-half-alt" style="color:#fbbf24;"></i>
+          <span style="color: white; margin-left: 10px;">(4.8 rating) &bull; 1,234 students enrolled</span>
+        </div>
+        <div class="course-instructor" style="color: white;">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=100" alt="Instructor" style="width: 40px; height: 40px;">
+          <span>Created by <strong>Dr. Angela Yu</strong></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Course Details Content -->
+  <section style="background-color: var(--bg-color);">
+    <div class="container course-details-grid">
+      
+      <!-- Main Content -->
+      <div class="course-main-content">
+        <h3>Course Description</h3>
+        <p style="margin-bottom: 1.5rem; color: var(--text-light);">Have you always wanted to learn computer programming but are afraid it'll be too difficult? Or perhaps you know other programming languages but are interested in learning the Python language quickly?</p>
+        <p style="margin-bottom: 1.5rem; color: var(--text-light);">This course will teach you Python in a practical manner, with every lecture comes a full coding screencast and a corresponding code notebook!</p>
+
+        <h3>What you'll learn</h3>
+        <ul style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 2rem; color: var(--text-dark);">
+          <li><i class="fas fa-check" style="color: var(--success); margin-right: 10px;"></i> Build 100 projects in 100 days</li>
+          <li><i class="fas fa-check" style="color: var(--success); margin-right: 10px;"></i> Master Python by building apps</li>
+          <li><i class="fas fa-check" style="color: var(--success); margin-right: 10px;"></i> Learn Selenium, Beautiful Soup</li>
+          <li><i class="fas fa-check" style="color: var(--success); margin-right: 10px;"></i> Create GUIs with Tkinter</li>
+        </ul>
+
+        <h3>Instructor Profile</h3>
+        <div style="display: flex; gap: 1.5rem; align-items: flex-start; margin-bottom: 2rem; background: white; padding: 1.5rem; border-radius: 8px; border: 1px solid var(--border-color);">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=150" alt="Instructor" style="width: 100px; height: 100px; border-radius: 50%;">
+          <div>
+            <h4 style="font-size: 1.25rem; font-weight: 700; color: var(--text-dark);">Dr. Angela Yu</h4>
+            <p style="color: var(--primary-color); font-weight: 500; margin-bottom: 0.5rem;">Lead Python Developer</p>
+            <p style="color: var(--text-light); font-size: 0.9rem;">I'm a developer with a passion for teaching. I'm the lead instructor at the App Brewery, London's leading programming bootcamp.</p>
+          </div>
+        </div>
+
+        <h3>Course Curriculum</h3>
+        <ul class="curriculum-list">
+          <li class="curriculum-item">
+            <span>Section 1: Setup & Python Basics</span>
+            <span>4 Lectures &bull; 45 min</span>
+          </li>
+          <li class="curriculum-item">
+            <span>Section 2: Data Types and Variables</span>
+            <span>6 Lectures &bull; 1 hr 20 min</span>
+          </li>
+          <li class="curriculum-item">
+            <span>Section 3: Control flow and Logic</span>
+            <span>8 Lectures &bull; 2 hr</span>
+          </li>
+          <li class="curriculum-item">
+            <span>Section 4: Object Oriented Programming</span>
+            <span>10 Lectures &bull; 3 hr 15 min</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Sidebar -->
+      <div>
+        <div class="course-sidebar-card">
+          <img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?auto=format&fit=crop&q=80&w=600" alt="Course Thumbnail" style="width:100%; border-radius: 8px; margin-bottom: 1.5rem;">
+          <div class="course-sidebar-price">$49.99</div>
+          <button class="btn enroll-btn" data-course="Complete Python Bootcamp" style="width: 100%; font-size: 1.1rem; padding: 15px;">Enroll Now</button>
+          
+          <ul class="course-meta-list">
+            <li><span><i class="fas fa-clock" style="margin-right: 8px;"></i> Duration</span> <span>22 hours</span></li>
+            <li><span><i class="fas fa-video" style="margin-right: 8px;"></i> Lectures</span> <span>156</span></li>
+            <li><span><i class="fas fa-signal" style="margin-right: 8px;"></i> Skill Level</span> <span>Beginner to Pro</span></li>
+            <li><span><i class="fas fa-language" style="margin-right: 8px;"></i> Language</span> <span>English</span></li>
+            <li><span><i class="fas fa-certificate" style="margin-right: 8px;"></i> Certificate</span> <span>Yes</span></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">Eduvora</div>
+          <p>Learn without limits and build your future with our world-class courses.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="courses.html">Courses</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <ul class="footer-links">
+            <li>Email: info@eduvora.com</li>
+            <li>Phone: +1 234 567 890</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Eduvora. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

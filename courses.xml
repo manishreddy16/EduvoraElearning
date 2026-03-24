@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<courses xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="courses.xsd">
+
+    <course id="c1">
+        <title>Complete AI Automation and Agentic AI bootcamp</title>
+        <instructor>Krishai Technologies pvt Limited</instructor>
+        <price currency="INR">499.00</price>
+        <duration>6 weeks / 40 hours</duration>
+        <rating>4.8</rating>
+        <tags>
+            <tag>Premium</tag>
+            <tag>Bestseller</tag>
+        </tags>
+    </course>
+
+    <course id="c2">
+        <title>Full Stack Web Development Masterclass</title>
+        <instructor>Krishai Technologies pvt Limited</instructor>
+        <price currency="INR">499.00</price>
+        <duration>40 hrs</duration>
+        <rating>4.8</rating>
+        <tags>
+            <tag>Premium</tag>
+            <tag>Bestseller</tag>
+        </tags>
+    </course>
+
+    <course id="c3">
+        <title>Data Science and Machine Learning with Python</title>
+        <instructor>Krishai Technologies pvt Limited</instructor>
+        <price currency="INR">499.00</price>
+        <duration>40 hrs</duration>
+        <rating>4.8</rating>
+        <tags>
+            <tag>Premium</tag>
+            <tag>Bestseller</tag>
+        </tags>
+    </course>
+
+    <course id="c4">
+        <title>Cloud Computing with AWS and DevOps</title>
+        <instructor>Krishai Technologies pvt Limited</instructor>
+        <price currency="INR">499.00</price>
+        <duration>40 hrs</duration>
+        <rating>4.8</rating>
+        <tags>
+            <tag>Premium</tag>
+            <tag>Bestseller</tag>
+        </tags>
+    </course>
+
+</courses>

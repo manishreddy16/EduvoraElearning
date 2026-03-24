@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eduvora - Learn Without Limits</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">Eduvora</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-item active">Home</a></li>
+        <li><a href="about.html" class="nav-item">About</a></li>
+        <li><a href="courses.html" class="nav-item">Courses</a></li>
+        <li><a href="contact.html" class="nav-item">Contact</a></li>
+        <li><a href="login.html" class="nav-item">Login</a></li>
+     </ul>
+      <div class="nav-auth">
+        <div id="authButtons">
+         
+          <a href="register.html" class="btn">Register</a>
+        </div>
+        <div id="userProfile">
+          <span id="userNameDisplay"></span>
+          <button id="logoutBtn" class="btn btn-outline" style="padding: 6px 16px;">Logout</button>
+        </div>
+      </div>
+      <button class="hamburger" id="hamburger">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Learn Without Limits with Eduvora</h1>
+      <p class="hero-subtitle">Master new skills with world-class instruction. Build your future today.</p>
+      <div class="hero-buttons">
+        <div id="heroGuestActions">
+          <a href="register.html" class="btn">Register Now</a>
+          <a href="courses.html" class="btn btn-outline" style="color: white; border-color: white;">Browse Courses</a>
+        </div>
+        <div id="heroUserActions" style="display: none;">
+          <a href="courses.html" class="btn">Explore Courses</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features/Benefits -->
+  <section class="features">
+    <div class="container">
+      <h2 class="section-title">Why Choose Eduvora?</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <i class="fas fa-laptop-code feature-icon"></i>
+          <h3 class="feature-title">Expert Instructors</h3>
+          <p>Learn directly from industry professionals and experts with years of experience.</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-certificate feature-icon"></i>
+          <h3 class="feature-title">Certifications</h3>
+          <p>Earn recognizable certificates upon completion to boost your resume.</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-infinity feature-icon"></i>
+          <h3 class="feature-title">Lifetime Access</h3>
+          <p>Learn at your own pace with lifetime access to your enrolled courses.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Courses Preview -->
+  <section class="courses-section" style="background-color: white;">
+    <div class="container">
+      <h2 class="section-title">Featured Courses</h2>
+      <div class="courses-grid">
+        <!-- Course 1 -->
+        <div class="course-card">
+          <div class="course-img-wrapper">
+            <span class="course-category">Development</span>
+            <img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?auto=format&fit=crop&q=80&w=600" alt="Python Course" class="course-img">
+          </div>
+          <div class="course-content">
+            <div class="course-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span>(4.8)</span>
+            </div>
+            <h3 class="course-title">Complete Python Bootcamp</h3>
+            <div class="course-instructor">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=100" alt="Instructor">
+              <span>Dr. Angela Yu</span>
+            </div>
+            <p style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 1rem;">Learn Python like a Professional Start from the basics and go all the way to creating your own apps.</p>
+            <div class="course-footer">
+              <span class="course-price">$49.99</span>
+              <a href="course-details.html" class="btn btn-outline" style="padding: 8px 16px;">Details</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Course 2 -->
+        <div class="course-card">
+          <div class="course-img-wrapper">
+            <span class="course-category">Web Design</span>
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=600" alt="Web Dev" class="course-img">
+          </div>
+          <div class="course-content">
+            <div class="course-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>(5.0)</span>
+            </div>
+            <h3 class="course-title">The Web Developer Bootcamp</h3>
+            <div class="course-instructor">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=100" alt="Instructor">
+              <span>Colt Steele</span>
+            </div>
+            <p style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 1rem;">The only course you need to learn web development - HTML, CSS, JS, Node, and More!</p>
+            <div class="course-footer">
+              <span class="course-price">$59.99</span>
+              <a href="course-details.html" class="btn btn-outline" style="padding: 8px 16px;">Details</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div style="text-align: center; margin-top: 3rem;">
+        <a href="courses.html" class="btn">View All Courses</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">Eduvora</div>
+          <p>Learn without limits and build your future with our world-class courses.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="courses.html">Courses</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <ul class="footer-links">
+            <li>Email: info@eduvora.com</li>
+            <li>Phone: +1 234 567 890</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Eduvora. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
